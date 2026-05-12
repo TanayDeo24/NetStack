@@ -1,4 +1,4 @@
-Project: Raw Sockets
+Project: NetStack
 
 High Level Design:
 
